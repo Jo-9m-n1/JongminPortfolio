@@ -965,11 +965,11 @@ function processCommand(cmd, outputArea, overlay) {
         case 'df':
             outputArea.innerHTML += 
 `Filesystem            Size     Used      Avail  Use%   Mounted on
-<span style="color:#FFD700;">/dev/hackathons      11.0G     9.0G       2.0G   82%   /mnt/trophy-case</span>
+<span style="color:#FFD700;">/dev/hackathons      12.0G    10.0G       2.0G   83%   /mnt/trophy-case</span>
 /dev/other           16.0G     8.4G       7.6G   52%   /home/jongmin
 
-<span class="term-keyword">Status:</span> 9/11 Hackathons won 
-Win Rate: <span style="color:#00ff00;">82%</span> [████████░░]
+<span class="term-keyword">Status:</span> 10/12 Hackathons won 
+Win Rate: <span style="color:#00ff00;">83%</span> [████████░░]
 `;
             break;
 
